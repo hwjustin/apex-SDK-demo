@@ -1,0 +1,15 @@
+{
+  "name": "apex-sdk-test",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "npx tsx test.ts"
+  },
+  "dependencies": {
+    "apex-sdk": "file:../apex-SDK"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
